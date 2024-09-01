@@ -1,3 +1,2 @@
 [[Supported Formats]]
-
 [[Example Code]]
