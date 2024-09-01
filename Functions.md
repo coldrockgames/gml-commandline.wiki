@@ -1,31 +1,36 @@
 `ARGS` is an instance of the `CommandLineArgs` class provided with the local package.
 
-This class offers these methods to investigate the command line arguments you received:
+This class also captures all [GameMaker Command Line Parameters](https://manual.gamemaker.io/monthly/en/Settings/Command_Line_Parameters.htm).
 
-## `has_switch`, `get_switch`, `is_switch_enabled` (name, case_sensitive = false)
-Use these functions to look for switches in the command line.<br/>
-* `has_switch` simply returns `true` or `false`, indicating whether a switch does exist at all<br/>
-* `get_switch` returns either `undefined`, if the switch does not exist, or a struct containing two members:<br/>`name`: The name of the switch, and<br/>`op`: The _operator_ of the switch. This can be any character from the `ARGS_SWITCH_IDENTIFIERS` macro set in `CommandLine_Configuration`, by default `+`, `-` and `/ `<br/>
-* `is_switch_enabled` is a convenience shortcut to look for a switch and returns true only, if the operator of the switch is `ARGS_SWITCH_ENABLED` (a `+` by default)
+> [!TIP]
+> It is worth to note, that the _GameMaker Command Line Arguments_, according to the documentation above, all start with a `-` character, and not with `--`. So, the `ARGS` class will interpret all these parameters as _switches_ (see below).
 
+Use these methods to investigate the command line parameters you received:
 
-Returns true, if the command line contained a switch with the specified name.\
-If you also need to know, whether the switch has a specific operator (`+`, `-`), you should use `get_switch` (see below).
-
-Example:\
-Commandline given: `yourgame.exe +debug +console -log`\
-contains 3 switches:
-|switch|operator (op)|
-|---|---|
-|`debug`|`+`|
-|`console`|`+`|
-|`log`|`-`|
-
-So, at startup, you could look for your switches like this:
 ```js
-// For switches, it's best to map the args to your own variables used in the game
-run_debug_mode = (ARGS.has_switch("debug") && ARGS.get_switch("debug").op == "+");
+ARGS
+    .count
+    .exe_name
 
+    .has_switch(...)
+    .get_switch(...)
+    .is_switch_enabled(...)
+
+    .has_option(...)
+
+    .has_command(...)
+    .get_command(...)
 ```
 
-### get_switch
+## `count` and `exe_name`
+Those variables hold the number of parameters specified and the name of the executable that is currently running.
+
+## All other functions
+All other functions receive _two arguments_:
+
+* `name` -- The name of the switch/option/command you are looking for
+` `case_sensitive` -- Default is `false`, whether to do a case_sensitive search for the name or not (in almost all thinkable scenarios you will want to leave this at its default value of `false`)
+
+---
+
+To see, how this can work in your game, take a look at the [[Example Code]] page.
