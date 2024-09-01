@@ -20,6 +20,7 @@ Command line given: `yourgame.exe -w=1280 -h=720`
 
 ```js
 if (ARGS.has_command("w") && ARGS.has_command("h")) {
+    window_set_fullscreen(false);
     window_set_size(
         ARGS.get_command("w").value,
         ARGS.get_command("h").value
