@@ -4,7 +4,6 @@
 
 ||
 |---|
-|[[Home]]|
 |[[Import and Use]]|
 |[[Configuration]]|
 |[[Functions]]|
