@@ -1,1 +1,10 @@
-Welcome to the gml-commandline wiki!
+Page Index
+
+||
+|---|
+|[[Home]]|
+|[[Import and Use]]|
+|[[Configuration]]|
+|[[Functions]]|
+|[[Supported Formats]]|
+|[[Example Code]]|
