@@ -1,2 +1,3 @@
-[[Supported Formats]]\
+[[Supported Formats]]
+
 [[Example Code]]
