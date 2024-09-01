@@ -31,6 +31,9 @@ All other functions receive _two arguments_:
 * `name` -- The name of the switch/option/command you are looking for
 ` `case_sensitive` -- Default is `false`, whether to do a case_sensitive search for the name or not (in almost all thinkable scenarios you will want to leave this at its default value of `false`)
 
+Example:  `if (ARGS.has_switch("console")) initialize_debug_console();`\
+For more examples, make sure, you look through [[Example Code]].
+
 ## Direct Access
 If you do not want to use the methods above, you may also access the internal arrays directly, so you can loop through them.
 
