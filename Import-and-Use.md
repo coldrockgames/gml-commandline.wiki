@@ -29,3 +29,10 @@ if (ARGS.has_option("fullscreen"))
    window_set_fullscreen(true);
 
 ```
+
+> [!TIP]
+> The `ENSURE_ARGS` macro only needs to be called, when running in _global scope_. If you analyze your commandline arguments in the _Create_ event of any controller object, it is guaranteed, that the `ARGS` global already has a value and the commandline has been analyzed.
+
+---
+
+Now find out, how to use the `ARGS` class in the [[Functions]] page.
