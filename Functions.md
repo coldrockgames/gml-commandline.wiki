@@ -25,11 +25,23 @@ ARGS
 ## `count` and `exe_name`
 Those variables hold the number of parameters specified and the name of the executable that is currently running.
 
-## All other functions
+## All Other Functions
 All other functions receive _two arguments_:
 
 * `name` -- The name of the switch/option/command you are looking for
 ` `case_sensitive` -- Default is `false`, whether to do a case_sensitive search for the name or not (in almost all thinkable scenarios you will want to leave this at its default value of `false`)
+
+## Direct Access
+If you do not want to use the methods above, you may also access the internal arrays directly, so you can loop through them.
+
+The internal arrays are named as:
+```js
+ARGS
+    .args[]       // All arguments in the order they were supplied
+    .switches[]
+    .options[]
+    .commands[]
+```
 
 ---
 
