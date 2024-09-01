@@ -2,6 +2,8 @@
 
 ### [[Import and Use]]
 
+### [[Configuration]]
+
 ### [[Functions]]
 
 ### [[Supported Formats]]
