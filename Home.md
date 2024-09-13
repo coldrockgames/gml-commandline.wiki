@@ -5,7 +5,7 @@
 ||
 |---|
 |[[Import and Use]]|
-|[[The Example Program]]|
+|[[The Demo Program]]|
 |[[Configuration]]|
 |[[Functions]]|
 |[[Supported Formats]]|
