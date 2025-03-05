@@ -2,8 +2,8 @@
 
 # CommandLine Wiki Page Index
 
-||
-|---|
+|||
+|---|---|
 |[[Import and Use]]|Step by Step|
 |[[The Demo Program]]|Windows Shortcut example|
 |[[Configuration]]|Macro definitions|
