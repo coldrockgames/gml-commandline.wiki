@@ -49,5 +49,5 @@ global.verbose_log = ARGS.is_switch_enabled("verbose");
 Command line given: `yourgame.exe -software`
 
 ```js
-if (has_switch("software") global.shader_details = false; 
+if (has_switch("software")) global.shader_details = false; 
 ```
