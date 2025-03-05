@@ -4,9 +4,9 @@
 
 ||
 |---|
-|[[Import and Use]]|
-|[[The Demo Program]]|
-|[[Configuration]]|
-|[[Functions]]|
-|[[Supported Formats]]|
-|[[Example Code]]|
+|[[Import and Use]]|Step by Step|
+|[[The Demo Program]]|Windows Shortcut example|
+|[[Configuration]]|Macro definitions|
+|[[Functions]]|Interface of the library|
+|[[Supported Formats]]|How to format your arguments|
+|[[Example Code]]|Some usage examples|
