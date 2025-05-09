@@ -51,3 +51,14 @@ Command line given: `yourgame.exe -software`
 ```js
 if (has_switch("software")) global.shader_details = false; 
 ```
+
+## Scan through the `args` manually
+Sometimes you might want to receive "just a file name" or other things, that are not in the pattern of a command, a switch or an option.
+
+You can always analyze the commandline by yourself. Just loop through the `args` array:
+```js
+for (var i = 0; i < ARGS.count; i++) {
+    var arg = ARGS.args[@i];
+    // ... do whatever you want
+}
+```
